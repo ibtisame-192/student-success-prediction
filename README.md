@@ -7,3 +7,11 @@ academique des etudiants.
 ## Objectifs - Analyser les resultats academiques. - Preparer les donnees. - Entrainer un modele de Machine Learning. - Produire une prediction explicable. 
   
 ## Technologies - Python - Pandas - Scikit-learn - Git et GitHub
+
+## Fonctionnalités prévues
+
+- Collecter et analyser les données des étudiants.
+- Prétraiter les données.
+- Entraîner un modèle de Machine Learning.
+- Prédire la réussite des étudiants.
+- Évaluer les performances du modèle.
